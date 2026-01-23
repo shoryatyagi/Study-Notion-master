@@ -33,7 +33,7 @@ function Home() {
         setCatalogPageData(null);
       }
     };
-    
+
     fetchCatalogPageData();
   }, [dispatch]);
   return (
